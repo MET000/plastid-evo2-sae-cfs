@@ -1,0 +1,26 @@
+{
+  "checkpoint": "$WORK/SAE_outputs/batchtopk_v2/last.pt",
+  "split": "cfs",
+  "regions": 33100,
+  "tokens": {
+    "all": 7514400,
+    "real": 3757200,
+    "shuf": 3757200
+  },
+  "d_sae": 8192,
+  "average_k": 64,
+  "inference_threshold": 0.5052640438079834,
+  "mean_l0_under_gate": 75.3387505323113,
+  "dead_under_gate": 400,
+  "dead_under_gate_frac": 0.048828125,
+  "near_dead_under_gate": {
+    "<1e-05": 529,
+    "<0.0001": 4346,
+    "<0.001": 5907
+  },
+  "dead_during_training_snapshot": 522,
+  "dead_during_training_frac": 0.063720703125,
+  "features_only_real": 69,
+  "features_only_shuffled": 47,
+  "features_both_labels": 7676
+}

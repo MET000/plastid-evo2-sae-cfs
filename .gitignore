@@ -1,0 +1,15 @@
+# Large data and model files
+*.h5
+*.pt
+*.sif
+*.npy
+*.tar.gz
+*.csv.gz
+
+# Job logs and Python cache
+logs/
+*.out
+*.err
+__pycache__/
+*.pyc
+.Rhistory

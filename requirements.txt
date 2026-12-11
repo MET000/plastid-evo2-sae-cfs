@@ -1,0 +1,9 @@
+# Reference environment: Singularity image built from
+#   nvcr.io/nvidia/clara/bionemo-framework:2.7.1
+# (Python 3.12.3, PyTorch 2.8.0a0+5228986 from NGC 25.06, CUDA 12.9).
+# numpy and h5py versions were recorded at run time in cfs_summary.json;
+# the pandas version was not recorded.
+torch>=2.4
+numpy==1.26.4
+h5py==3.14.0
+pandas
