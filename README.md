@@ -98,4 +98,4 @@ This internship was funded by the Precursor2 project of the INRAE DIGITBIO metap
 
 ## License
 
-No license has been chosen yet. Until then, all rights are reserved.
+Released under the MIT License. See [LICENSE](LICENSE).
